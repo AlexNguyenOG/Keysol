@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:47:12.271Z",
+  "updatedAt": "2026-12-13T20:48:06.272Z",
   "scores": {
     "wooting-60he-plus": 66,
     "wooting-two-he": 65,
@@ -7,7 +7,7 @@
     "corsair-k70-max": 71,
     "hyperx-alloy-rise": 55,
     "hyperx-origins-2-pro-65": 54,
-    "corsair-k70-pro-tkl-he": 53,
+    "corsair-k70-pro-tkl-he": 67,
     "steelseries-apex-pro-gen3": 52,
     "razer-huntsman-v3-pro-tkl-8khz": 50,
     "razer-huntsman-v3-pro-mini": 49,
@@ -17,7 +17,7 @@
     "hyperx-origins-2-65": 41,
     "hyperx-origins-2-1800": 40,
     "logitech-g-pro-x-tkl-lightspeed": 38,
-    "corsair-k70-rgb-pro": 69,
+    "corsair-k70-rgb-pro": 49,
     "ducky-one-3-rgb-tkl": 34,
     "ducky-one-3-rgb-full": 33,
     "ducky-one-3-mini-sf": 32,
@@ -28,6 +28,6 @@
     "keychron-q6-he-8k": 47,
     "nuphy-field75-he": 61,
     "steelseries-apex-pro-tkl-v2": 80,
-    "steelseries-apex-pro-mini": 45
+    "steelseries-apex-pro-mini": 79
   }
 }
